@@ -115,7 +115,7 @@ offices_criteria = {
     "join tbh": "TBH",
     "join %%lily%%": "Lily",
     "lily": "Lily",
-    "%%lily%%: "Lily",
+    "%%lily%%": "Lily",
     "the funny": None,
     "empress wasc": None,
     "ern": "ERN",
